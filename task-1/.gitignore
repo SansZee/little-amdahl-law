@@ -1,0 +1,7 @@
+# build artifacts
+server/.builds/
+
+# locust run logs (results/ CSVs, PNGs, HTML, summary.json are deliverables)
+results/locust_master.log
+results/locust_worker.log
+results/server.log

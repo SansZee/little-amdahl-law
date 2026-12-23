@@ -1,0 +1,10 @@
+# output spike
+runs/
+*.pt
+clip.mp4
+.venv/
+__pycache__/
+
+# klip bukti besar (README tetap ikut)
+clips/*.mp4
+clips/*.gif
